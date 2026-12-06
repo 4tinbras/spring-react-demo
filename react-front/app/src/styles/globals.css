@@ -1,6 +1,7 @@
 :root {
   --background: #ffffff;
   --foreground: #171717;
+  --complementary: #363535;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -240,6 +241,7 @@ footer {
 .carousel-image-container {
   display: flex;
   gap: 50px;
+  margin: 0 15px;
 }
 
 .carousel-image {
@@ -284,6 +286,11 @@ footer {
   display: inline-block;
   height: 100%;
   align-self: center;
+  writing-mode: vertical-lr;
+  font-size: 2rem;
+  text-align: center;
+  text-decoration: none;
+  background-color: var(--foreground);
 }
 
 .fade {
