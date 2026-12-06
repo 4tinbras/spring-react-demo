@@ -272,16 +272,6 @@ footer {
 
 }
 
-.carousel-from-right {
-  left: 150px;
-  translate: -150px;
-}
-
-.carousel-from-left {
-  left: -150px;
-  translate: 150px;
-}
-
 .carousel-image-margin {
   /*transition: transform 0.1s;*/
   transition: translate 0s, scale 1s;
