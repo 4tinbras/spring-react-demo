@@ -96,6 +96,14 @@ footer {
   display: inline-block;
 }
 
+.display-none {
+  display: none;
+}
+
+.display-none-important {
+  display: none !important;
+}
+
 .two-column-layout {
   column-count: 2;
   column-gap: 20px;
@@ -110,10 +118,6 @@ footer {
 
 .float-right {
   float: right;
-}
-
-.display-hidden {
-  display: none;
 }
 
 .link-button {
@@ -248,7 +252,7 @@ footer {
   translate: 0;
 }
 
-.carousel-image-full-size {
+.carousel-image-full-size-from-right {
   position: relative;
   left: 150px;
 
@@ -256,7 +260,26 @@ footer {
   translate: -150px;
   scale: 150% 150%;
 
+}
 
+.carousel-image-full-size-from-left {
+  position: relative;
+  left: -150px;
+
+  transition: translate 1s, scale 2s;
+  translate: 150px;
+  scale: 150% 150%;
+
+}
+
+.carousel-from-right {
+  left: 150px;
+  translate: -150px;
+}
+
+.carousel-from-left {
+  left: -150px;
+  translate: 150px;
 }
 
 .carousel-image-margin {
