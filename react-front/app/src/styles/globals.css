@@ -281,6 +281,11 @@ footer {
   translate: 0;
 }
 
+.carousel-image-margin-outer {
+  transition: translate 0s, scale 1s;
+  scale: 100% 100%
+}
+
 .image-switch-anchor {
   cursor: pointer;
   display: inline-block;

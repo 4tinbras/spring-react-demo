@@ -18,7 +18,7 @@ export function SecondaryButton({initialButtonText, onClickHandler}: {
 export function ImagesCarousel() {
 
     const NO_OF_ITEMS: number = 9;
-    const OUTER_MARGIN_ITEMS: number = 1;
+    const OUTER_MARGIN_ITEMS: number = 2;
     const INNER_MARGIN_ITEMS: number = 1;
     const [activeImage, setActiveImage] = useState<number>(0);
     const [directionIndex, setDirectionIndex] = useState<number>(0);
@@ -54,7 +54,11 @@ export function ImagesCarousel() {
                     return "carousel-image-full-size-from-left carousel-image";
                 }
             } else {
-                return "carousel-image carousel-image-margin";
+                if (isImageWithinMargin(imageCounterId, activeImage, INNER_MARGIN_ITEMS)) {
+                    return "carousel-image carousel-image-margin";
+                } else {
+                    return "carousel-image carousel-image-margin-outer";
+                }
             }
         }
     }
