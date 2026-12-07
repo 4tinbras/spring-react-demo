@@ -15,6 +15,8 @@ export function SecondaryButton({initialButtonText, onClickHandler}: {
                     className={"button-secondary"}>{initialButtonText}</button>)
 }
 
+
+//TODO: refactor to accept an array of values that would be converted to items
 export function ImagesCarousel() {
 
     const NO_OF_ITEMS: number = 9;
