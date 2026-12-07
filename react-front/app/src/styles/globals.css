@@ -1,6 +1,7 @@
 :root {
   --background: #ffffff;
   --foreground: #171717;
+  --complementary: #363535;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -94,6 +95,14 @@ footer {
 
 .display-inline-block {
   display: inline-block;
+}
+
+.display-none {
+  display: none;
+}
+
+.display-none-important {
+  display: none !important;
 }
 
 .two-column-layout {
@@ -222,7 +231,84 @@ footer {
 }
 /*/HBT*/
 
+.carousel-container {
+  height: 300px;
+  align-items: center;
+  align-content: center;
+  display: flex;
+}
 
+.carousel-image-container {
+  display: flex;
+  gap: 50px;
+  margin: 0 15px;
+}
+
+.carousel-image {
+  display: inline-block;
+  background-color: #2980b9;
+  color: white;
+  width: 150px;
+  height: 150px;
+  /*transform: scale(50%, 50%);*/
+  translate: 0;
+}
+
+.carousel-image-full-size-from-right {
+  position: relative;
+  left: 150px;
+
+  transition: translate 1s, scale 2s;
+  translate: -150px;
+  scale: 150% 150%;
+
+}
+
+.carousel-image-full-size-from-left {
+  position: relative;
+  left: -150px;
+
+  transition: translate 1s, scale 2s;
+  translate: 150px;
+  scale: 150% 150%;
+
+}
+
+.carousel-image-margin {
+  /*transition: transform 0.1s;*/
+  transition: translate 0s, scale 1s;
+  scale: 120% 120%;
+  translate: 0;
+}
+
+.carousel-image-margin-outer {
+  transition: translate 0s, scale 1s;
+  scale: 100% 100%
+}
+
+.image-switch-anchor {
+  cursor: pointer;
+  display: inline-block;
+  height: 100%;
+  align-self: center;
+  writing-mode: vertical-lr;
+  font-size: 2rem;
+  text-align: center;
+  text-decoration: none;
+  background-color: var(--foreground);
+}
+
+.fade {
+  animation-name: fade;
+  animation-duration: 1.5s;
+}
+
+@keyframes fade {
+  from {opacity: .4}
+  to {opacity: 1}
+}
+
+/*_____________________________Mobile styles_____________________________*/
 
 @media (max-width: 680px) {
   .top-container {
